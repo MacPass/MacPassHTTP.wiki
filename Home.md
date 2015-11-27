@@ -1,4 +1,4 @@
-MacPassHTTP is a port of the KeePass KeePassHTTP plugin to MacPass
+MacPassHTTP is a port of the KeePassHTTP plugin to MacPass
 
 ## Using MacPassHTTP
 Follow the Readme to build and install the MacPassHTTP plugin.
