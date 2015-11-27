@@ -5,6 +5,7 @@ Follow the Readme to build and install the MacPassHTTP plugin.
 
 ### Connecting remotely
 By default, adding MacPassHTTP on MacPass also enables remote connections (Encrypted with a 256-bit AES key; [see here](https://github.com/pfn/keepasshttp/#security)). This connection is an HTTP connection on **port 19455**. Passifox/ChromeIPass have an "advanced settings" menu which will allow you to change the IP address and port to the appropriate setting. You can use the MacPassHTTP settings to customise the port.
+
 <img width="588" src="https://raw.githubusercontent.com/MacPass/MacPassHTTP/31f462004b59da5a96d1dfb8fb872e41169d61ed/Documentation/Settings.png">
 
 ### Details
